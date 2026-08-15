@@ -1,3 +1,4 @@
 "How to..." short tutorials:
 * [How to use light linking feature](https://github.com/Tugcga/Sycles/wiki/How-to-use-light-linking-feature)
 * [How to render outlines](https://github.com/Tugcga/Sycles/wiki/How-to-render-outlines)
+* [How to use Raycast shader node](https://github.com/Tugcga/Sycles/wiki/How-to-use-Raycast-shader-node)
